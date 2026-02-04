@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+ <%- include('./partials/head.ejs')%>
+
+    <body>
+      <!--navbar-->
+      <%-include('./partials/nav.ejs')%>
+  
+      <!--body-->
+    <div class="container mt-5">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="logo.png" class="img-fluid">
+        </div>
+        <div class="col-md-6">
+          <h2>Manage Everything in One Place</h2>
+          <p style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+            Our system helps you manage projects, users and data efficiently.
+          </p>
+              <form action="/Register" >
+            <Button class="start" style="color:red;background-color: lightblue; border-color: red;font-size:30px; font-weight:700;font-family:  'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;border-radius: 50px;">Get Started!</Button>
+          </form>
+        </div>
+   
+      </div>
+      <!--Footer-->
+          <%-include('./partials/footer.ejs')%>
+    </div>
+
+
+      
+   
+
+
+    </body>
+</html>

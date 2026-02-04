@@ -1,0 +1,41 @@
+    <!DOCTYPE html>
+    <html>
+
+   <%- include('./partials/head.ejs')%>
+    <body>
+    <div class="container mt-5 listPage">
+        <h1>Hi, <%=Uname%>👋</h1>
+        <form action="/list" method="post">
+            <div class="input-group input-group">
+                <input type="hidden" name="userId" value="<%= userId %>">
+                <input type="hidden" name="Uname" value="<%= Uname %>">
+                <input class="form-control" type="text" id="inputTask" name="task" placeholder="What do you want to do today?" style="width:600px"/>
+            <button class="btn btn-primary" id="addBtn">Add a Task</button>
+            </div>
+            </form>
+
+
+
+                  <div class="row">
+    <ul class="list-group mt-5 col-md-5" id="tasks">
+        <% if(tasks.length > 0) { %>
+                    <% tasks.forEach((t) => { %>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <%= t.task %> <a href="/delete/<%= t.id%>?uid=<%= userId %>&uname=<%=Uname %>" class="text-danger" id="done"> Done
+                            </a>
+                        </li>
+                    <% }); %>
+                <% } else { %>
+                    <li class="list-group-item text-muted">No tasks found. Add your first task!</li>
+                <% } %>
+
+  
+    </ul>
+
+
+    </div>
+    
+    </div>
+
+    </body>
+    </html>

@@ -1,0 +1,75 @@
+    <!DOCTYPE HTML>
+    <HTML>
+
+<%-include('./partials/head.ejs')%>
+
+            <BODY>
+
+                <!--navbar-->
+  <%-include('./partials/nav.ejs')%>
+
+
+<!--Register-->
+            <div class="container mt-2">
+
+        <div class="card" style="width: 35rem;">
+        <img src="timeManage.png" class="card-img-top" alt="...">
+        <div class="card-body">
+
+     <form action="/register" id="btnR" method="post">
+        <div class="mb-3 row">
+        <label for="staticEmail" class="col-sm-2 col-form-label">Email</label>
+        <div class="col-sm-8">
+            <input type="email" name="email"  class="form-control" id="staticEmail" placeholder="email@example.com" required/>
+        </div>
+        </div>
+
+        <div class="mb-3 row">
+            
+        <label for="Uname" class="col-sm-2 col-form-label">Name</label>
+        <div class="col-sm-8">
+            <input type="text"  class="form-control" id="Uname"  name="name" required/>
+        </div>
+        </div>
+     
+        <div class="input-group mb-3">
+            <input type="password" class="form-control" id="inputPassword" placeholder="password" required minlength="8"  name="password">
+       <button class="btn btn-outline-secondary" type="button" onclick="myFunction()">
+    👁️
+  </button>
+        </div>
+        <div class="text-center mb-2">
+        <button class="btn btn-danger w-45" >Register</button>
+        </form>
+
+        </div>
+        </div>
+        </div>
+
+<!--Footer-->
+
+     <%-include('./partials/footer.ejs')%>
+    </div>
+
+
+
+
+
+
+        <script>
+            
+//Showing the password
+function myFunction(){
+        let x=document.getElementById("inputPassword");
+        if(x.type=="password"){
+                x.type="text";
+        }
+        else{
+              x.type="password";      
+        }
+}
+        </script>
+
+            </BODY>
+  
+    </HTML>
